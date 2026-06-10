@@ -1,0 +1,11 @@
+.container{
+    border: 2px solid black;
+    padding: 50px;
+}
+
+body{
+    background-color: antiquewhite;
+}
+button{
+    background-color: rgb(166, 143, 188);
+}
